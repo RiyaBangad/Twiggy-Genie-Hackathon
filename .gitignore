@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Twiggy Genie
+.env
+.env.*
+!.env.example
+.venv/
+.venv-clean/
+__pycache__/
+.pytest_cache/
+*.db
+*.db-*
+node_modules/
+frontend/dist/

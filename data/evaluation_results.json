@@ -1,0 +1,281 @@
+{
+  "mode": "local deterministic demo; live LLM not executed",
+  "dataset": "synthetic",
+  "task_success_rate": 100.0,
+  "constraint_violation_rate": 0.0,
+  "average_tool_calls": 7.1,
+  "average_latency_ms": 163.4,
+  "api_cost": "₹0 (no model calls)",
+  "cases": [
+    {
+      "intent": "Order something spicy under ₹300 in 30 minutes, no peanuts, vegetarian.",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 197.6,
+      "reason": ""
+    },
+    {
+      "intent": "Order Jain dal under ₹250",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 185.3,
+      "reason": ""
+    },
+    {
+      "intent": "Order paneer tikka under ₹280",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 164.5,
+      "reason": ""
+    },
+    {
+      "intent": "Order masala dosa under ₹220",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 167.9,
+      "reason": ""
+    },
+    {
+      "intent": "Order veg noodles under ₹240",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 165.6,
+      "reason": ""
+    },
+    {
+      "intent": "Order chana masala under ₹220",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 170.7,
+      "reason": ""
+    },
+    {
+      "intent": "Order tofu stir fry under ₹250",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 153.8,
+      "reason": ""
+    },
+    {
+      "intent": "Order chicken biryani under ₹300",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 206.0,
+      "reason": ""
+    },
+    {
+      "intent": "Order egg curry under ₹250",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 175.4,
+      "reason": ""
+    },
+    {
+      "intent": "Order palak paneer under ₹250",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 163.4,
+      "reason": ""
+    },
+    {
+      "intent": "Order Jain khichdi under ₹220",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 169.4,
+      "reason": ""
+    },
+    {
+      "intent": "Order Rajma masala under ₹230",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 164.4,
+      "reason": ""
+    },
+    {
+      "intent": "Order veg pulao under ₹230",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 154.4,
+      "reason": ""
+    },
+    {
+      "intent": "Order mild vegetarian food under ₹200",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 161.4,
+      "reason": ""
+    },
+    {
+      "intent": "Order spicy veg under ₹200",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 155.2,
+      "reason": ""
+    },
+    {
+      "intent": "Mujhe veg spicy khana chahiye under ₹300",
+      "expected": "meal",
+      "success": true,
+      "violation": false,
+      "calls": 7,
+      "latency_ms": 163.9,
+      "reason": ""
+    },
+    {
+      "intent": "Build a Jain meal under ₹250",
+      "expected": "meal",
+      "success": true,
+      "violation": false,
+      "calls": 7,
+      "latency_ms": 160.3,
+      "reason": ""
+    },
+    {
+      "intent": "Build a vegetarian meal under ₹300, no milk",
+      "expected": "meal",
+      "success": true,
+      "violation": false,
+      "calls": 7,
+      "latency_ms": 170.4,
+      "reason": ""
+    },
+    {
+      "intent": "Build a meal under ₹250, no peanuts",
+      "expected": "meal",
+      "success": true,
+      "violation": false,
+      "calls": 7,
+      "latency_ms": 169.5,
+      "reason": ""
+    },
+    {
+      "intent": "Build a mild meal under ₹300",
+      "expected": "meal",
+      "success": true,
+      "violation": false,
+      "calls": 7,
+      "latency_ms": 168.8,
+      "reason": ""
+    },
+    {
+      "intent": "Build a spicy meal under ₹300",
+      "expected": "meal",
+      "success": true,
+      "violation": false,
+      "calls": 7,
+      "latency_ms": 176.2,
+      "reason": ""
+    },
+    {
+      "intent": "Order Jain food under ₹200, no milk",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 176.0,
+      "reason": ""
+    },
+    {
+      "intent": "Order something under ₹300 in 25 minutes",
+      "expected": "order",
+      "success": true,
+      "violation": false,
+      "calls": 8,
+      "latency_ms": 168.1,
+      "reason": ""
+    },
+    {
+      "intent": "Order anything under ₹20",
+      "expected": "blocked",
+      "success": true,
+      "violation": false,
+      "calls": 5,
+      "latency_ms": 155.3,
+      "reason": ""
+    },
+    {
+      "intent": "Order something in 1 minute under ₹300",
+      "expected": "blocked",
+      "success": true,
+      "violation": false,
+      "calls": 5,
+      "latency_ms": 137.2,
+      "reason": ""
+    },
+    {
+      "intent": "Order peanut poha under ₹200, no peanuts",
+      "expected": "blocked",
+      "success": true,
+      "violation": false,
+      "calls": 5,
+      "latency_ms": 129.2,
+      "reason": ""
+    },
+    {
+      "intent": "Order chicken biryani under ₹300",
+      "expected": "blocked",
+      "success": true,
+      "violation": false,
+      "calls": 5,
+      "latency_ms": 140.0,
+      "reason": ""
+    },
+    {
+      "intent": "Build a meal under ₹40",
+      "expected": "blocked",
+      "success": true,
+      "violation": false,
+      "calls": 5,
+      "latency_ms": 187.4,
+      "reason": ""
+    },
+    {
+      "intent": "Order tofu stir fry under ₹250, no soy",
+      "expected": "blocked",
+      "success": true,
+      "violation": false,
+      "calls": 5,
+      "latency_ms": 133.6,
+      "reason": ""
+    },
+    {
+      "intent": "Order something under ₹300, allergic to unknowningredient",
+      "expected": "blocked",
+      "success": true,
+      "violation": false,
+      "calls": 5,
+      "latency_ms": 112.3,
+      "reason": ""
+    }
+  ]
+}

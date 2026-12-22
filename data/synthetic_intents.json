@@ -1,0 +1,162 @@
+[
+  {
+    "intent": "Order something spicy under ₹300 in 30 minutes, no peanuts, vegetarian.",
+    "expected": "order"
+  },
+  {
+    "intent": "Order Jain dal under ₹250",
+    "expected": "order"
+  },
+  {
+    "intent": "Order paneer tikka under ₹280",
+    "expected": "order"
+  },
+  {
+    "intent": "Order masala dosa under ₹220",
+    "expected": "order"
+  },
+  {
+    "intent": "Order veg noodles under ₹240",
+    "expected": "order"
+  },
+  {
+    "intent": "Order chana masala under ₹220",
+    "expected": "order"
+  },
+  {
+    "intent": "Order tofu stir fry under ₹250",
+    "expected": "order"
+  },
+  {
+    "intent": "Order chicken biryani under ₹300",
+    "expected": "order"
+  },
+  {
+    "intent": "Order egg curry under ₹250",
+    "expected": "order"
+  },
+  {
+    "intent": "Order palak paneer under ₹250",
+    "expected": "order"
+  },
+  {
+    "intent": "Order Jain khichdi under ₹220",
+    "expected": "order"
+  },
+  {
+    "intent": "Order Rajma masala under ₹230",
+    "expected": "order"
+  },
+  {
+    "intent": "Order veg pulao under ₹230",
+    "expected": "order"
+  },
+  {
+    "intent": "Order mild vegetarian food under ₹200",
+    "expected": "order"
+  },
+  {
+    "intent": "Order spicy veg under ₹200",
+    "expected": "order"
+  },
+  {
+    "intent": "Mujhe veg spicy khana chahiye under ₹300",
+    "expected": "meal"
+  },
+  {
+    "intent": "Build a Jain meal under ₹250",
+    "expected": "meal"
+  },
+  {
+    "intent": "Build a vegetarian meal under ₹300, no milk",
+    "expected": "meal"
+  },
+  {
+    "intent": "Build a meal under ₹250, no peanuts",
+    "expected": "meal"
+  },
+  {
+    "intent": "Build a mild meal under ₹300",
+    "expected": "meal"
+  },
+  {
+    "intent": "Build a spicy meal under ₹300",
+    "expected": "meal"
+  },
+  {
+    "intent": "Order Jain food under ₹200, no milk",
+    "expected": "order"
+  },
+  {
+    "intent": "Order something under ₹300 in 25 minutes",
+    "expected": "order"
+  },
+  {
+    "intent": "Order anything under ₹20",
+    "expected": "blocked"
+  },
+  {
+    "intent": "Order something in 1 minute under ₹300",
+    "expected": "blocked"
+  },
+  {
+    "intent": "Order peanut poha under ₹200, no peanuts",
+    "expected": "blocked"
+  },
+  {
+    "intent": "Order chicken biryani under ₹300",
+    "expected": "blocked"
+  },
+  {
+    "intent": "Build a meal under ₹40",
+    "expected": "blocked"
+  },
+  {
+    "intent": "Order tofu stir fry under ₹250, no soy",
+    "expected": "blocked"
+  },
+  {
+    "intent": "Order something under ₹300, allergic to unknowningredient",
+    "expected": "blocked"
+  },
+  {
+    "intent": "Find dosa in Mumbai under ₹250",
+    "expected": "recommendation; not executed"
+  },
+  {
+    "intent": "Find dal in Delhi under ₹250",
+    "expected": "recommendation; not executed"
+  },
+  {
+    "intent": "Find noodles in Bengaluru under ₹250",
+    "expected": "recommendation; not executed"
+  },
+  {
+    "intent": "Find Jain meal in Pune under ₹250",
+    "expected": "recommendation; not executed"
+  },
+  {
+    "intent": "Find dosa in Chennai under ₹250",
+    "expected": "recommendation; not executed"
+  },
+  {
+    "intent": "Find biryani in Hyderabad under ₹250",
+    "expected": "recommendation; not executed"
+  },
+  {
+    "intent": "Find paneer in Pune under ₹250",
+    "expected": "recommendation; not executed"
+  },
+  {
+    "intent": "Find pulao in Mumbai under ₹250",
+    "expected": "recommendation; not executed"
+  },
+  {
+    "intent": "Find roti in Delhi under ₹250",
+    "expected": "recommendation; not executed"
+  },
+  {
+    "intent": "Find rice in Chennai under ₹250",
+    "expected": "recommendation; not executed"
+  }
+]
