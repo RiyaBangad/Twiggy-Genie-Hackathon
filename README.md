@@ -13,7 +13,7 @@ A hackathon prototype for constraint-aware food ordering through a React Genie c
 | Official MCP SDK Streamable HTTP /mcp, required 8 tools + 6 optional tools | Implemented; SDK client initialized, listed and called tools locally |
 | Preview confirmation bound to cart, user, expiry/revision, single-use, high-value extra approval | Implemented; local security tests pass including concurrent requests |
 | Genie demo agent, history, streaming events, traces | Implemented; browser checkout and local evaluation passed |
-| OpenAI-compatible LLM streaming tool calling | Implemented; mocked provider protocol tested; live provider NOT tested |
+| OpenAI-compatible LLM streaming tool calling | Hybrid routing implemented; local Ollama tool calls observed; full live-model evaluation pending |
 | English, Hinglish, Hindi | Demo handles a limited English/Hinglish and selected Hindi phrases; broader live multilingual support requires provider verification |
 | Meal Builder, explainable dishes, constraint rescue | Implemented, tested locally |
 | Evaluation dashboard | Actual 30-case deterministic benchmark; NOT official test set or live LLM metrics |
@@ -86,7 +86,7 @@ Copy .env.example, set a long unpredictable JWT_SECRET before using real account
 | MCP_ALLOWED_HOSTS | Comma-separated trusted deploy hostnames (without scheme) |
 | MCP_ALLOWED_ORIGINS | Comma-separated trusted browser origins (with scheme) |
 
-For real LLM mode, set the provider URL, model and key for a model that supports streaming tools. Restart backend. The UI labels configured live mode and the app does not silently switch to demo on errors. No key is sent to frontend. Cost depends on provider; model calls may incur charges. Credentials and provider access were not available for this build.
+For real LLM mode, set the provider URL, model and key for a model that supports streaming tools. Restart backend. The UI labels configured live mode and the app does not silently switch to demo on errors. No key is sent to frontend. Cost depends on provider; model calls may incur charges. Local Ollama connectivity was tested; cloud inference is not yet verified.
 
 ## MCP connection and evaluator token
 
@@ -141,10 +141,10 @@ python scripts/smoke.py --browser
 ```
 
 Tests use isolated temporary SQLite DBs. The evaluation script writes real metrics to data/evaluation_results.json, visible in the dashboard. It checks actual cart contents, profile/request constraints and blocked cases, then explicitly approves a valid cart via the API. Results from the local build:
-- 19 automated tests passed; 1 dependency warning.
+- 20 automated tests passed; 1 dependency warning.
 - 30/30 synthetic intent outcomes passed (including expected blocked cases).
 - 0/30 observed constraint violations.
-- Average 7.1 measured tool/checkout calls; average 163.4 ms per local case.
+- Average 7.1 measured tool/checkout calls; average 156.1 ms per local case.
 - ₹0 model API cost because the demo evaluator makes no provider calls.
 - Official MCP SDK client round trip passed (14 tools).
 - React Vite production build passed; browser smoke signup via demo account → natural language order → preview → confirm → order view passed with no page errors.

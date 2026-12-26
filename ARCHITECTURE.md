@@ -68,3 +68,6 @@ ETA = preparation + 5 min overhead + ceil(haversine city-center distance / 20 km
 
 ## Tradeoffs
 SQLite local setup is simple; production configuration supports PostgreSQL but has not been exercised against a real PostgreSQL instance. Integer rupees avoid floating currency rounding; real paise/taxes/payment reconciliation are out of scope. One restaurant simplifies logistics. JWT stored in sessionStorage during demo; HTTPS and stronger session hardening needed for production. Raw account credentials and bearer tokens are never added to tool traces. The demo uses a fixed synthetic dataset; import requires mapping organizer columns first.
+
+## Hybrid routing update (26 December 2026)
+Recognized generic food requests and simple cart commands use the deterministic fast route. Complex requests use the configured LLM and allow-listed tools. The model receives the latest eight messages and up to six search results per call, while the UI retains full results. Backend guardrails remain authoritative. Local Ollama tool calls and fast-route behavior were tested; full live-model evaluations and cloud inference remain pending. The demo evaluation explicitly disables LLM calls.

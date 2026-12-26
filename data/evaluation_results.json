@@ -4,7 +4,7 @@
   "task_success_rate": 100.0,
   "constraint_violation_rate": 0.0,
   "average_tool_calls": 7.1,
-  "average_latency_ms": 163.4,
+  "average_latency_ms": 156.1,
   "api_cost": "₹0 (no model calls)",
   "cases": [
     {
@@ -13,7 +13,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 197.6,
+      "latency_ms": 303.0,
       "reason": ""
     },
     {
@@ -22,7 +22,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 185.3,
+      "latency_ms": 155.4,
       "reason": ""
     },
     {
@@ -31,7 +31,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 164.5,
+      "latency_ms": 150.4,
       "reason": ""
     },
     {
@@ -40,7 +40,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 167.9,
+      "latency_ms": 149.1,
       "reason": ""
     },
     {
@@ -49,7 +49,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 165.6,
+      "latency_ms": 150.1,
       "reason": ""
     },
     {
@@ -58,7 +58,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 170.7,
+      "latency_ms": 156.0,
       "reason": ""
     },
     {
@@ -67,7 +67,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 153.8,
+      "latency_ms": 153.1,
       "reason": ""
     },
     {
@@ -76,7 +76,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 206.0,
+      "latency_ms": 213.4,
       "reason": ""
     },
     {
@@ -85,7 +85,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 175.4,
+      "latency_ms": 159.8,
       "reason": ""
     },
     {
@@ -94,7 +94,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 163.4,
+      "latency_ms": 180.1,
       "reason": ""
     },
     {
@@ -103,7 +103,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 169.4,
+      "latency_ms": 147.6,
       "reason": ""
     },
     {
@@ -112,7 +112,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 164.4,
+      "latency_ms": 151.7,
       "reason": ""
     },
     {
@@ -121,7 +121,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 154.4,
+      "latency_ms": 151.8,
       "reason": ""
     },
     {
@@ -130,7 +130,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 161.4,
+      "latency_ms": 160.5,
       "reason": ""
     },
     {
@@ -139,7 +139,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 155.2,
+      "latency_ms": 156.5,
       "reason": ""
     },
     {
@@ -148,7 +148,7 @@
       "success": true,
       "violation": false,
       "calls": 7,
-      "latency_ms": 163.9,
+      "latency_ms": 158.8,
       "reason": ""
     },
     {
@@ -157,7 +157,7 @@
       "success": true,
       "violation": false,
       "calls": 7,
-      "latency_ms": 160.3,
+      "latency_ms": 161.4,
       "reason": ""
     },
     {
@@ -166,7 +166,7 @@
       "success": true,
       "violation": false,
       "calls": 7,
-      "latency_ms": 170.4,
+      "latency_ms": 157.4,
       "reason": ""
     },
     {
@@ -175,7 +175,7 @@
       "success": true,
       "violation": false,
       "calls": 7,
-      "latency_ms": 169.5,
+      "latency_ms": 147.1,
       "reason": ""
     },
     {
@@ -184,7 +184,7 @@
       "success": true,
       "violation": false,
       "calls": 7,
-      "latency_ms": 168.8,
+      "latency_ms": 175.8,
       "reason": ""
     },
     {
@@ -193,7 +193,7 @@
       "success": true,
       "violation": false,
       "calls": 7,
-      "latency_ms": 176.2,
+      "latency_ms": 143.8,
       "reason": ""
     },
     {
@@ -202,7 +202,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 176.0,
+      "latency_ms": 138.6,
       "reason": ""
     },
     {
@@ -211,7 +211,7 @@
       "success": true,
       "violation": false,
       "calls": 8,
-      "latency_ms": 168.1,
+      "latency_ms": 128.4,
       "reason": ""
     },
     {
@@ -220,7 +220,7 @@
       "success": true,
       "violation": false,
       "calls": 5,
-      "latency_ms": 155.3,
+      "latency_ms": 117.8,
       "reason": ""
     },
     {
@@ -229,7 +229,7 @@
       "success": true,
       "violation": false,
       "calls": 5,
-      "latency_ms": 137.2,
+      "latency_ms": 122.2,
       "reason": ""
     },
     {
@@ -238,7 +238,7 @@
       "success": true,
       "violation": false,
       "calls": 5,
-      "latency_ms": 129.2,
+      "latency_ms": 131.1,
       "reason": ""
     },
     {
@@ -247,7 +247,7 @@
       "success": true,
       "violation": false,
       "calls": 5,
-      "latency_ms": 140.0,
+      "latency_ms": 137.8,
       "reason": ""
     },
     {
@@ -256,7 +256,7 @@
       "success": true,
       "violation": false,
       "calls": 5,
-      "latency_ms": 187.4,
+      "latency_ms": 174.3,
       "reason": ""
     },
     {
@@ -265,7 +265,7 @@
       "success": true,
       "violation": false,
       "calls": 5,
-      "latency_ms": 133.6,
+      "latency_ms": 131.7,
       "reason": ""
     },
     {
@@ -274,7 +274,7 @@
       "success": true,
       "violation": false,
       "calls": 5,
-      "latency_ms": 112.3,
+      "latency_ms": 118.9,
       "reason": ""
     }
   ]

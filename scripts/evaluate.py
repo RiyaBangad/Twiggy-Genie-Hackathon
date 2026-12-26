@@ -5,7 +5,7 @@ root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root))
 os.environ['DATABASE_URL']='sqlite:///'+str(Path(tempfile.mkdtemp())/'evaluation.db')
 os.environ['JWT_SECRET']='evaluation-only-secret-12345678901234567890'
-os.environ.pop('LLM_API_KEY',None)
+os.environ['LLM_API_KEY']=''
 from fastapi.testclient import TestClient
 from backend.main import app
 from backend.commerce import DIETS,normalize
