@@ -234,3 +234,5 @@ __pycache__/
 *.db-*
 node_modules/
 frontend/dist/
+
+.vscode/

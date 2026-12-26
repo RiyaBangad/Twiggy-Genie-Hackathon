@@ -144,7 +144,7 @@ def test_live_provider_mock_stream_and_block(client,monkeypatch):
             assert 'place_order' not in [t['function']['name'] for t in kwargs['json']['tools']]
             self.i+=1;return Response(self.i)
     monkeypatch.setattr(agent.httpx,'Client',FakeClient)
-    ev=list(agent.chat(uid,'Find vegetarian food under ₹300'))
+    ev=list(agent.chat(uid,'Find vegetarian food under ₹300 and campare the options'))
     assert any(x.get('name')=='search_restaurants' and x['ok'] for x in ev)
     assert any(x.get('name')=='place_order' and not x['ok'] for x in ev)
     assert any(x.get('text')=='Review the recommendations.' for x in ev)
@@ -154,3 +154,41 @@ def test_reset_request(client):
     assert client.post('/api/request/reset',headers=h,json={'approved':True}).json()['ok']
     assert not call(client,h,'view_cart')['data']['items']
     assert not confirm(client,h,cid)['ok']
+
+
+def test_hybrid_fast_route_and_hinglish(client, monkeypatch):
+    from backend import agent
+
+    h = account(client)
+    uid = authenticate(h['Authorization'])
+    monkeypatch.setenv('LLM_API_KEY', 'mock-key')
+
+    text = (
+        'Mujhe 300 ke andar spicy vegetarian food chahiye, '
+        'bina peanuts ke, 30 minutes mein'
+    )
+
+    constraints = agent.parse(text)
+
+    assert constraints['budget'] == 300
+    assert constraints['max_eta'] == 30
+    assert constraints['diet'] == 'veg'
+    assert constraints['spice'] == 'high'
+    assert 'peanuts' in constraints['allergens']
+    assert agent.prefer_fast_path(text, constraints)
+
+    provider_calls = []
+
+    def unexpected_provider(*args, **kwargs):
+        provider_calls.append(True)
+        raise AssertionError('Fast route must not call the LLM')
+
+    monkeypatch.setattr(agent.httpx, 'Client', unexpected_provider)
+
+    events = list(agent.chat(uid, text))
+
+    assert not provider_calls
+    assert any(
+        e.get('name') == 'search_restaurants' and e['ok']
+        for e in events
+    )
