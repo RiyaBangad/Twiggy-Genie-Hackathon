@@ -7,7 +7,27 @@ from starlette.responses import JSONResponse
 from .mcp_models import OUTPUTS,TypedResult
 from typing import Annotated
 import inspect, os
-mcp=FastMCP('Twiggy Genie',stateless_http=True,json_response=True,streamable_http_path='/mcp',transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=True,allowed_hosts=['localhost:*','127.0.0.1:*','testserver']+os.getenv('MCP_ALLOWED_HOSTS','').split(','),allowed_origins=['http://localhost:*','http://127.0.0.1:*']+os.getenv('MCP_ALLOWED_ORIGINS','').split(',')))
+mcp = FastMCP(
+    'Twiggy Genie',
+    stateless_http=True,
+    json_response=True,
+    streamable_http_path='/mcp',
+    transport_security=TransportSecuritySettings(
+        enable_dns_rebinding_protection=True,
+        allowed_hosts=[
+            'localhost:*',
+            '127.0.0.1:*',
+            'testserver',
+            'twiggy-genie-hackathon.onrender.com',
+            'twiggy-genie-hackathon.onrender.com:443'
+        ] + os.getenv('MCP_ALLOWED_HOSTS', '').split(','),
+        allowed_origins=[
+            'http://localhost:*',
+            'http://127.0.0.1:*',
+            'https://twiggy-genie-hackathon.onrender.com'
+        ] + os.getenv('MCP_ALLOWED_ORIGINS', '').split(',')
+    )
+)
 def make_tool(name,schema):
     # SDK sees explicit typed signatures generated from the registry.
     out=TypedResult[OUTPUTS[name]]
