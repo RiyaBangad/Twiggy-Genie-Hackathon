@@ -52,7 +52,13 @@ def limit(request,kind,n):
     q.append(now)
 def public(u):return {k:getattr(u,k) for k in ['name','email','city','address','diet','allergens','budget','constraints']}
 @app.get('/api/health')
-def health():return {'status':'ok','mode':mode(),'dataset':'synthetic development catalogue'}
+def health():
+    return {
+        'status': 'ok',
+        'mode': mode(),
+        'dataset': 'synthetic development catalogue',
+        'database': engine.dialect.name
+    }
 @app.post('/api/signup')
 def signup(p:Signup,request:Request):
     limit(request,'signup',10)
